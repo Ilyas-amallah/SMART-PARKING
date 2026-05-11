@@ -379,8 +379,8 @@ function Contact() {
               <div style={{ display:"flex", gap:10 }}>
                 {[
                   { icon:<IconGithub />, label:"GitHub",   href:"https://github.com" },
-                  { icon:<IconLinkedIn />, label:"LinkedIn", href:"https://linkedin.com" },
-                  { icon:<IconMail size={16} />, label:"Email", href:"mailto:support@smartparking.com" },
+                  { icon:<IconLinkedIn />, label:"LinkedIn", href:"https://www.linkedin.com/in/ilyas-amallah-796818330?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
+                  { icon:<IconMail size={16} />, label:"Email", href:"mailto:ilyasamallah2@gmail.com" },
                 ].map(l => (
                   <a key={l.label} href={l.href} target="_blank" rel="noreferrer"
                     className="scp-social"
