@@ -1,0 +1,454 @@
+/* =======================
+   GLOBAL RESET
+======================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background:#EEF5FC;
+  color:#111827;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar,
+.user-navbar{
+  background:#1A3A6C;
+  color:white;
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:Georgia, serif;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.nav-links,
+.links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a,
+.links a{
+  color:#D6E8F8;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.nav-links a:hover,
+.links a:hover{
+  color:white;
+}
+
+/* =======================
+   HERO SECTION
+======================= */
+.hero{
+  text-align:center;
+  padding:90px 20px;
+  background:linear-gradient(135deg,#2E6DB4,#1A3A6C);
+  color:white;
+}
+
+.hero h1{
+  font-size:48px;
+  font-family:Georgia, serif;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  color:#D6E8F8;
+}
+
+/* =======================
+   STATS CARDS
+======================= */
+.stats-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:50px;
+  flex-wrap:wrap;
+}
+
+.stat-card{
+  background:white;
+  padding:30px;
+  width:280px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+}
+
+.stat-card h3{
+  color:#1A3A6C;
+  margin-bottom:15px;
+  font-family:Georgia;
+}
+
+.stat-card p{
+  font-size:32px;
+  font-weight:bold;
+  color:#2E6DB4;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer{
+  background:#0A1628;
+  color:#D6E8F8;
+  text-align:center;
+  padding:20px;
+  margin-top:50px;
+}
+
+/* =======================
+   ABOUT PAGE
+======================= */
+.about-page{
+  max-width:1000px;
+  margin:50px auto;
+  padding:40px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.about-page h1{
+  color:#1A3A6C;
+  font-family:Georgia;
+  margin-bottom:20px;
+}
+
+.about-page h2{
+  margin-top:25px;
+  color:#2E6DB4;
+}
+
+.about-page p,
+.about-page li{
+  line-height:1.8;
+  margin-bottom:15px;
+}
+
+.about-page ul{
+  padding-left:20px;
+}
+
+/* =======================
+   CONTACT PAGE
+======================= */
+.contact-page{
+  max-width:900px;
+  margin:50px auto;
+  padding:40px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.contact-page h1{
+  color:#1A3A6C;
+  margin-bottom:20px;
+  font-family:Georgia;
+}
+
+.contact-info{
+  margin:25px 0;
+}
+
+.contact-info h3{
+  color:#2E6DB4;
+  margin-top:15px;
+}
+
+.contact-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:14px;
+  border:1px solid #B3D4F0;
+  border-radius:8px;
+  outline:none;
+}
+
+.contact-form textarea{
+  min-height:120px;
+}
+
+.contact-form button{
+  background:#2E6DB4;
+  color:white;
+  padding:14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact-form button:hover{
+  background:#1A3A6C;
+}
+
+/* =======================
+   PARKING PAGE
+======================= */
+.parking-page{
+  padding:50px;
+}
+
+.parking-page h1{
+  text-align:center;
+  color:#1A3A6C;
+  margin-bottom:30px;
+}
+
+.place-card{
+  background:white;
+  padding:20px;
+  margin:15px auto;
+  max-width:600px;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.place-card p{
+  margin-bottom:8px;
+}
+
+/* =======================
+   LOGIN
+======================= */
+.login-container{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#0F2544,#2E6DB4);
+}
+
+.login-box{
+  background:white;
+  padding:40px;
+  width:400px;
+  border-radius:15px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+  text-align:center;
+}
+
+.login-box h1{
+  color:#1A3A6C;
+  font-family:Georgia;
+  margin-bottom:10px;
+}
+
+.login-box p{
+  color:#6B7280;
+  margin-bottom:25px;
+}
+
+.login-box input{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border:1px solid #B3D4F0;
+  border-radius:8px;
+}
+
+.login-box input:focus{
+  border:2px solid #2E6DB4;
+  outline:none;
+}
+
+.login-box button{
+  width:100%;
+  padding:14px;
+  background:#2E6DB4;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.login-box button:hover{
+  background:#1A3A6C;
+}
+.register-link{
+  margin-top:20px;
+  font-size:14px;
+}
+
+.register-link a{
+  color:#2E6DB4;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.register-link a:hover{
+  color:#1A3A6C;
+}
+.register-link{
+  margin-top:20px;
+  font-size:14px;
+}
+
+.register-link a{
+  color:#2E6DB4;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.register-link a:hover{
+  color:#1A3A6C;
+}
+/* Fond page */
+.parking-map-page {
+  background-color: #F3F4F6;
+  font-family: Arial, sans-serif;
+}
+
+/* Titres */
+.title {
+  font-family: Georgia;
+  font-size: 32pt;
+  font-weight: bold;
+  color: #1A3A6C;
+  margin-bottom: 16px;
+}
+
+.popup-title {
+  font-family: Georgia;
+  font-size: 18pt;
+  color: #1E4D8C;
+  font-weight: normal;
+}
+
+/* Carte */
+.map-container {
+  height: 600px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Marker personnalisé */
+.marker-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 11pt;
+  font-family: Arial, sans-serif;
+}
+
+/* Table Bootstrap avec couleurs charte */
+.table th {
+  background-color: #1A3A6C;
+  color: #FFFFFF;
+  font-family: Georgia;
+  font-weight: bold;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #FFFFFF;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) {
+  background-color: #EEF5FC;
+}
+
+/* Badges */
+.badge-success {
+  background-color: #E8F5E9;
+  color: #1A6B3A;
+  font-weight: bold;
+}
+
+.badge-danger {
+  background-color: #FEE2E2;
+  color: #DC2626;
+  font-weight: bold;
+}
+
+/* Card */
+.login-link{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  color:#6B7280;
+}
+
+.login-link span{
+  font-weight:500;
+}
+
+.login-link a{
+  color:#2E6DB4;
+  font-weight:700;
+  text-decoration:none;
+  padding:6px 12px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.login-link a:hover{
+  background:#D6E8F8;
+  color:#1A3A6C;
+
+}
+.register-link{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  color:#6B7280;
+}
+
+.register-link span{
+  font-weight:500;
+}
+
+.register-link a{
+  color:#2E6DB4;
+  font-weight:700;
+  text-decoration:none;
+  padding:6px 12px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.register-link a:hover{
+  background:#D6E8F8;
+  color:#1A3A6C;
+}

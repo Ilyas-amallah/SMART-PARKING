@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 2,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 3,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 4,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 5,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 6,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 7,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 8,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 9,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 10,
+    "parking_id": 8,
+    "number": "A1",
+    "status": "available",
+    "updated_at": "2026-04-03 12:00:00"
+  }
+]

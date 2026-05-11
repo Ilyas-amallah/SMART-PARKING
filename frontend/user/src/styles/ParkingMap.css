@@ -1,0 +1,78 @@
+/* Fond page */
+.parking-map-page {
+  background-color: #F3F4F6;
+  font-family: Arial, sans-serif;
+}
+
+/* Titres */
+.title {
+  font-family: Georgia;
+  font-size: 32pt;
+  font-weight: bold;
+  color: #1A3A6C;
+  margin-bottom: 16px;
+}
+
+.popup-title {
+  font-family: Georgia;
+  font-size: 18pt;
+  color: #1E4D8C;
+  font-weight: normal;
+}
+
+/* Carte */
+.map-container {
+  height: 600px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Marker personnalisé */
+.marker-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 11pt;
+  font-family: Arial, sans-serif;
+}
+
+/* Table Bootstrap avec couleurs charte */
+.table th {
+  background-color: #1A3A6C;
+  color: #FFFFFF;
+  font-family: Georgia;
+  font-weight: bold;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #FFFFFF;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) {
+  background-color: #EEF5FC;
+}
+
+/* Badges */
+.badge-success {
+  background-color: #E8F5E9;
+  color: #1A6B3A;
+  font-weight: bold;
+}
+
+.badge-danger {
+  background-color: #FEE2E2;
+  color: #DC2626;
+  font-weight: bold;
+}
+
+/* Card */
+.card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  border: 0.5px solid #D1D5DB;
+}

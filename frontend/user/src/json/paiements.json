@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "parking_id": 1,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 2,
+    "user_id": 2,
+    "parking_id": 2,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 3,
+    "user_id": 3,
+    "parking_id": 3,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 4,
+    "user_id": 4,
+    "parking_id": 4,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 5,
+    "user_id": 5,
+    "parking_id": 5,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 6,
+    "user_id": 6,
+    "parking_id": 6,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 7,
+    "user_id": 7,
+    "parking_id": 7,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 8,
+    "user_id": 8,
+    "parking_id": 8,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 9,
+    "user_id": 9,
+    "parking_id": 9,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  },
+  {
+    "id": 10,
+    "user_id": 10,
+    "parking_id": 10,
+    "montant": 20.00,
+    "duree_heures": 2.50,
+    "methode": "card",
+    "statut": "paid",
+    "reference": "PAY123456",
+    "created_at": "2026-04-03 12:00:00"
+  }
+]
